@@ -1,0 +1,3 @@
+# Welcome to the Tupai wiki!
+
+Tupai is a modular POSIX-like operating system created for educational purposes. It aims to become a fully modular operating system kernel, userland and environment capable of hosting complex userland programs. It does not aim for full POSIX compliance, but compatibility where possible is desirable. Performance is also not a primary concern, and optimisations should not be made in ways that seriously compromise the design, readability or maintainability of the codebase.
